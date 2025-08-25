@@ -4,9 +4,10 @@ pipeline {
     stages {
         stage('Checkout') {
             steps {
-                git 'https://github.com/<your-username>/<your-repo>.git'
+                git 'https://github.com/shrutibist01/jenkins-pipeline-demo.git'
             }
         }
+
         stage('Build Docker Image') {
             steps {
                 script {
@@ -14,6 +15,7 @@ pipeline {
                 }
             }
         }
+
         stage('Run App') {
             steps {
                 script {
